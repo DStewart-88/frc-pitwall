@@ -19,6 +19,8 @@ Built by FRC Team 88 (TJ²) for our own robot, and open for any team to use or b
 
 ## Status
 
+Design notes, decisions, build status and the 2027 to-do list: [docs/status.md](docs/status.md).
+
 Phase 3 in progress: the app works on Linux (install, robot setup from the code, events, folder
 watching, reports). A Windows installer is in, not yet tried on a Windows machine. The command
 line still works too.
